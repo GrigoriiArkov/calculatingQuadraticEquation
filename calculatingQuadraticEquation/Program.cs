@@ -1,5 +1,5 @@
 ﻿using System;
-
+///отправка после изменения
 
 namespace calculatingQuadraticEquation
 {
